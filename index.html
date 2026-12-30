@@ -1,227 +1,173 @@
-<!--
-  Página principal: EcoRuta Temuco
-  Contiene navegación, eventos, clima, mapa y servicios.
-  Proyecto de Frontend ICINF1107.
--->
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EcoRuta Temuco</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/navegacion.css">
-    <link rel="stylesheet" href="css/distribucion.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <script src="js/menu.js" defer></script>
-    <script src="js/buscador.js" defer></script>
-    <script src="js/mapa-inicio.js" defer></script>
-    <script src="js/clima-index.js" defer></script>
-</head>
-<body>
-    <header class="navegacion-principal">
-        <a class="logo" href="index.html" aria-label="EcoRuta - Ir al inicio">EcoRuta</a>
-        <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú principal" hidden>
-            <span aria-hidden="true">☰</span>
-        </button>
-        <nav id="menu-principal" aria-label="Navegación principal">
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="pages/explorar.html#actividades">Rutas</a></li>
-                <li><a href="index.html#mapa">Mapa</a></li>
-                <li><a href="pages/lugares.html">Lugares de interés</a></li>
-                <li><a href="pages/clima.html">Clima</a></li>
-                <li><a href="pages/eventos.html">Eventos</a></li>
-                <li><a href="pages/explorar.html">Explorar</a></li>
-                <li><a href="pages/guias.html">Guías de viaje</a></li>
-                <li><a href="pages/servicios.html">Servicios</a></li>
-                <li><a href="pages/emprendimientos.html">Emprendimientos</a></li>
-                <li><a href="pages/gastronomia.html">Gastronomía</a></li>
-                <li><a href="aplicacion/#/">Aplicación</a></li>
-            </ul>
-        </nav>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Athletica Human Performance: kinesiología, rehabilitación y entrenamiento personalizado en Temuco, Chile."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Athletica Human Performance | Temuco</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Athletica, inicio">
+        <img class="brand-logo" src="logo.png" alt="Athletica Human Performance" />
+      </a>
+      <nav aria-label="Navegación principal">
+        <a class="nav-home" href="#inicio">Inicio</a>
+        <div class="evaluations-nav">
+          <a class="evaluations-link" href="evaluaciones.html">Evaluaciones</a>
+          <details class="nav-dropdown">
+            <summary aria-label="Abrir menú de evaluaciones">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="m3 6 5 5 5-5" />
+              </svg>
+            </summary>
+            <div class="dropdown-menu">
+              <span>Cuestionarios clínicos</span>
+              <span>Rendimiento físico</span>
+            </div>
+          </details>
+        </div>
+        <span class="nav-access" aria-disabled="true">Acceso</span>
+      </nav>
     </header>
 
-    <main>
-        <section>
-            <h1>Explora la <span>Araucanía</span></h1>
-            <div class="buscador-contenedor">
-            <form role="search" id="buscador-ecoruta">
-                <label for="destino">¿Dónde quieres ir?</label>
-                <input type="search" id="destino" name="destino" placeholder="Busca destinos, eventos o servicios" aria-controls="buscador-resultados" disabled>
-                <button type="submit" disabled>Buscar</button>
-            </form>
-            <div id="buscador-resultados" hidden>
-                <p id="buscador-estado" role="status" aria-live="polite"></p>
-                <ul id="buscador-lista" aria-label="Resultados de búsqueda"></ul>
+    <main id="inicio">
+      <section class="hero" aria-label="Athletica Human Performance">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">TEMUCO, CHILE</p>
+          <h1>ATHLETICA</h1>
+          <p class="hero-subtitle">Kinesiología · Rehabilitación · Entrenamiento</p>
+        </div>
+        <a class="scroll-cue" href="#bienvenidos" aria-label="Ir a Bienvenidos">
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 3v9m-4-4 4 4 4-4" />
+          </svg>
+        </a>
+      </section>
+
+      <section class="intro content-wrap" id="bienvenidos">
+        <p class="section-label">ATHLETICA HUMAN PERFORMANCE</p>
+        <div class="intro-content">
+          <h2>Bienvenidos a Athletica</h2>
+          <div class="intro-copy">
+            <p>
+              En Athletika Entrenamiento y Kinesiología entendemos el movimiento como una herramienta
+              fundamental para la salud, el bienestar y el desarrollo del rendimiento físico.
+            </p>
+            <p>
+              Somos un centro de kinesiología, rehabilitación y entrenamiento personalizado ubicado
+              en Temuco, Chile, donde abordamos a cada persona desde una perspectiva integral,
+              individualizada y basada en la evidencia científica.
+            </p>
+            <p>
+              Nuestro propósito es acompañar a las personas en cada etapa de su proceso, desde la
+              prevención y recuperación de lesiones hasta el desarrollo de sus capacidades físicas
+              y el retorno a sus actividades deportivas.
+            </p>
+            <p>
+              A través de la evaluación, la intervención kinésica y el entrenamiento, buscamos
+              potenciar la funcionalidad, promover un movimiento de calidad y contribuir a mejorar
+              la calidad de vida de quienes confían en nosotros.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="services content-wrap" id="especialidades">
+        <div class="services-heading">
+          <p class="section-label">CÓMO PODEMOS AYUDARTE</p>
+          <h2>Especialidades y servicios</h2>
+        </div>
+        <div class="service-list">
+          <article class="service-item">
+            <span class="service-number">01</span>
+            <div>
+              <h3>Modelo sin Open Gym</h3>
+              <p>
+                Todo el trabajo se organiza con enfoque personalizado, con más de cinco años de
+                trayectoria.
+              </p>
             </div>
-            <noscript>Activa JavaScript para buscar contenido de EcoRuta.</noscript>
+          </article>
+          <article class="service-item">
+            <span class="service-number">02</span>
+            <div>
+              <h3>Entrenamiento</h3>
+              <p>
+                Sesiones personalizadas 1:1, en parejas (2:1) y en grupos reducidos (hasta 5
+                personas), además de evaluaciones físicas.
+              </p>
             </div>
-            <img src="https://chile.travel/wp-content/uploads/2024/08/6bf4eec2-5-panoramas-imperdibles-de-la-region-de-la-araucania.jpg" alt="Paisaje natural de La Araucanía">
-        </section>
-
-        <!-- EVENTOS -->
-        <article>
-            <h2>Próximos eventos</h2>
-            <ul>
-                <li>
-                    <h3>Festival de Gastronomía Mapuche MOGEKONMEN</h3>
-                    <a href="https://temucotelevision.cl/web/2026/10/12/festival-de-gastronomia-mapuche-mogekonmen-regresa-a-kurarewe-el-30-y-31-de-octubre-y-1-de-noviembre/">
-                        Más información: 30 de octubre al 1 de noviembre de 2026 — Curarrehue, La Araucanía
-                    </a>
-                </li>
-                <li>
-                    <h3>EXPOSOFO 2026</h3>
-                    <a href="https://exposofo.cl/">
-                        Más información: 19 al 22 de noviembre de 2026 — Parque SOFO, Temuco
-                    </a>
-                </li>
-                <li>
-                    <h3>Trekking Guiado</h3>
-                    <a href="pages/eventos.html#evento-trekking">
-                        Fecha por confirmar — Senderos de La Araucanía. Información oficial del evento pendiente de confirmación.
-                    </a>
-                </li>
-            </ul>
-            <a href="pages/eventos.html">Ver todos los eventos</a>
-        </article>
-
-        <!-- CLIMA -->
-        <article>
-            <h2>Clima detallado</h2>
-            <label for="ciudad">Ciudad</label>
-            <select id="ciudad" name="ciudad">
-                    <option value="temuco" selected>Temuco</option>
-                    <option value="pucon">Pucón</option>
-                    <option value="villarrica">Villarrica</option>
-                    <option value="cunco">Cunco</option>
-                    <option value="curacautin">Curacautín</option>
-                    <option value="angol">Angol</option>
-                    <option value="lonquimay">Lonquimay</option>
-                    <option value="melipeuco">Melipeuco</option>
-                    <option value="carahue">Carahue</option>
-                </select>
-
-            <p id="clima-temperatura"><strong>Cargando °C</strong></p>
-            <p id="clima-estado" role="status" aria-live="polite">Cargando clima…</p>
-
-            <ul>
-                <li id="clima-humedad">Humedad: -- %</li>
-                <li id="clima-viento">Viento: -- km/h</li>
-                <li id="clima-sensacion">Sensación térmica: -- °C</li>
-            </ul>
-
-            <h3>Pronóstico</h3>
-            <ul id="pronostico-index">
-                <li>Hoy: mínima -- °C, máxima -- °C</li>
-                <li>Mañana: mínima -- °C, máxima -- °C</li>
-                <li>Pasado mañana: mínima -- °C, máxima -- °C</li>
-            </ul>
-            <a class="clima-ver-mas" href="pages/clima.html">Ver más</a>
-        </article>
-
-        <!-- MAPA -->
-        <section class="mapa-principal" id="mapa" aria-label="Mapa de La Araucanía">
-            <iframe
-                id="mapa-compartido"
-                title="Mapa interactivo de EcoRuta Temuco con búsqueda de lugares"
-                loading="lazy"
-                referrerpolicy="strict-origin-when-cross-origin"
-            >
-                <p>El mapa no está disponible en este navegador. <a href="aplicacion/mapa.html">Abrir el mapa de EcoRuta</a>.</p>
-            </iframe>
-        </section>
-
-        <!-- EXPLORAR Y SERVICIOS -->
-        <aside>
-            <section>
-                <h2>Explorar La Araucanía</h2>
-                <nav aria-label="Explorar La Araucanía">
-                    <ul class="explorar-grid">
-                        <li>
-                            <a href="pages/explorar.html#destinos">
-                                <span>
-                                    <strong>Destinos populares</strong>
-                                    <small>Lugares para visitar</small>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="pages/explorar.html#actividades">
-                                <span>
-                                    <strong>Rutas y senderos</strong>
-                                    <small>Recorridos y naturaleza</small>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="pages/emprendimientos.html">
-                                <span>
-                                    <strong>Emprendimientos locales</strong>
-                                    <small>Productos y negocios de la región</small>
-                                </span>
-                            </a>
-                        </li>
-                    </ul>
-                </nav>
-            </section>
-
-            <section>
-                <h2>Servicios para tu viaje</h2>
-                <nav aria-label="Servicios turísticos">
-                    <ul class="servicios-grid">
-                        <li>
-                            <a href="pages/servicios.html#alojamiento">
-                                <strong>Alojamiento</strong>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="pages/servicios.html#transporte">
-                                <strong>Transporte</strong>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="pages/gastronomia.html">
-                                <strong>Dónde comer</strong>
-                            </a>
-                        </li>
-                    </ul>
-                </nav>
-            </section>
-        </aside>
+          </article>
+          <article class="service-item">
+            <span class="service-number">03</span>
+            <div>
+              <h3>Kinesiología</h3>
+              <p>
+                Rehabilitación deportiva, lesiones, pre y postoperatorios, prevención y manejo de
+                sarcopenia, masaje terapéutico, recovery y piso pélvico (incluyendo acompañamiento
+                en embarazo).
+              </p>
+            </div>
+          </article>
+          <article class="service-item">
+            <span class="service-number">04</span>
+            <div>
+              <h3>Equipamiento</h3>
+              <p>
+                Promocionamos tecnología de presión neumática Keiser como rasgo diferenciador en la
+                zona.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
 
-    <!-- PIE DE PAGINA -->
-    <footer class="footer-principal">
-        <section>
-            <h2>Explora Araucanía</h2>
-            <p>
-                Descubre los secretos mejor guardados de La Araucanía.
-                Bosques de araucarias, volcanes y lagos te esperan.
-            </p>
-        </section>
-
-        <section>
-            <h2>Contacto</h2>
-            <address>
-                <p>
-                    Correo:
-                    <a href="mailto:info@exploraaraucania.cl">
-                        info@exploraaraucania.cl
-                    </a>
-                </p>
-                <p>
-                    Teléfono:
-                    <a href="tel:+56925456799">
-                        +56 9 2545 6799
-                    </a>
-                </p>
-            </address>
-        </section>
-
-        <p>&copy; 2026 Explora Araucanía. Todos los derechos reservados.</p>
+    <footer class="site-footer">
+      <a class="brand" href="#inicio" aria-label="Athletica, volver al inicio">
+        <img class="brand-logo" src="logo.png" alt="Athletica Human Performance" />
+      </a>
+      <div class="footer-contact">
+        <span class="footer-label">CONTACTO · DATOS PROVISIONALES</span>
+        <span class="footer-contact-item">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <rect x="2.5" y="4" width="15" height="12" rx="1.5" />
+            <path d="m3.5 5 6.5 5 6.5-5" />
+          </svg>
+          <span>Correo: correo@ejemplo.com</span>
+        </span>
+        <span class="footer-contact-item">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M16.8 9.7a6.8 6.8 0 0 1-10 6l-3.3.9.9-3.2a6.8 6.8 0 1 1 12.4-3.7Z" />
+            <path d="M7.2 6.8c.2-.3.4-.3.6-.3h.4c.2 0 .3.1.4.3l.6 1.4c.1.2.1.3-.1.5l-.5.5c-.2.2-.2.3-.1.5.3.6.8 1.1 1.3 1.5.4.3.9.6 1.5.8.2.1.3.1.5-.1l.5-.6c.2-.2.3-.2.5-.1l1.4.7c.2.1.3.2.3.4 0 .3-.2.8-.5 1-.3.3-.8.4-1.2.4-.5 0-1.1-.2-1.8-.5a8.4 8.4 0 0 1-3-2.1 8 8 0 0 1-1.7-2.8c-.2-.7-.2-1.3 0-1.7.2-.4.5-.6.8-.8Z" />
+          </svg>
+          <span>WhatsApp: +56 9 XXXX XXXX</span>
+        </span>
+        <a class="footer-contact-item" href="https://www.instagram.com/athleticakine/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="15" height="15" rx="4" />
+            <circle cx="10" cy="10" r="3.3" />
+            <circle class="icon-dot" cx="14.8" cy="5.5" r=".8" />
+          </svg>
+          <span>@Athleticakine</span>
+          <span class="footer-external" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <p class="footer-location">TEMUCO, CHILE</p>
     </footer>
-
-</body>
+  </body>
 </html>
