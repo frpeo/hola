@@ -1071,7 +1071,6 @@ a {
 }
 
 .catalog-placeholder.has-placeholder-image {
-  position: relative;
   display: block;
   overflow: hidden;
   border: 0;
@@ -1088,34 +1087,6 @@ a {
 
 .catalog-placeholder.has-placeholder-image:hover img {
   transform: scale(1.035);
-}
-
-.placeholder-caption {
-  position: absolute;
-  right: 9px;
-  bottom: 9px;
-  left: 9px;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  padding: 6px 8px;
-  border-radius: 2px;
-  background: rgba(29, 56, 62, 0.86);
-  box-shadow: none;
-  color: #fff;
-  font-size: 8px;
-  line-height: 1.2;
-}
-
-.placeholder-caption a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-.placeholder-caption a:hover,
-.placeholder-caption a:focus-visible {
-  color: #fff;
 }
 
 .catalog-placeholder:not(.has-placeholder-image) span {
