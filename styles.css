@@ -203,8 +203,8 @@ a {
 }
 
 .hero-image {
-  background-image: url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=85");
-  background-position: center 44%;
+  background-image: url("img/IMG-20261230-WA0020.jpg");
+  background-position: center 54%;
   background-size: cover;
   animation: image-settle 1.2s ease-out both;
 }
